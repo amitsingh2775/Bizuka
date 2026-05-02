@@ -1,0 +1,136 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+ 
+@import "nativewind/theme";
+
+@theme {
+    --color-background: #fff9e3;
+    --color-foreground: #081126;
+    --color-card: #fff8e7;
+    --color-muted: #f6eecf;
+    --color-muted-foreground: rgba(0, 0, 0, 0.6);
+    --color-primary: #081126;
+    --color-accent: #ea7a53;
+    --color-border: rgba(0, 0, 0, 0.1);
+    --color-success: #16a34a;
+    --color-destructive: #dc2626;
+     --color-yellow: #F7D44C;
+    --color-halfgreen:#8BCBB8;
+    --color-halfpurple:#99B7DD;
+    --color-subscription: #8fd1bd;
+    --font-sans: sans-regular;
+--font-sans-light: sans-light;
+--font-sans-medium: sans-medium;
+--font-sans-semibold: sans-semibold;
+--font-sans-bold: sans-bold;
+--font-sans-extrabold: sans-extrabold;
+
+    --spacing-0: 0px;
+    --spacing-1: 4px;
+    --spacing-2: 8px;
+    --spacing-3: 12px;
+    --spacing-4: 16px;
+    --spacing-5: 20px;
+    --spacing-6: 24px;
+    --spacing-7: 28px;
+    --spacing-8: 32px;
+    --spacing-9: 36px;
+    --spacing-10: 40px;
+    --spacing-11: 44px;
+    --spacing-12: 48px;
+    --spacing-14: 56px;
+    --spacing-16: 64px;
+    --spacing-18: 72px;
+    --spacing-20: 80px;
+    --spacing-24: 96px;
+    --spacing-30: 120px;
+
+    --font-sans: sans-regular;
+    --font-sans-light: sans-light;
+    --font-sans-medium: sans-medium;
+    --font-sans-semibold: sans-semibold;
+    --font-sans-bold: sans-bold;
+    --font-sans-extrabold: sans-extrabold;
+}
+
+@layer components {
+    .tabs-icon {
+        @apply size-12 items-center justify-center;
+    }
+
+    .tabs-pill {
+        @apply size-12 items-center justify-center rounded-full bg-transparent;
+    }
+
+    .tabs-active {
+        @apply bg-accent;
+    }
+
+    .tabs-glyph {
+        @apply size-6;
+    }
+    .profile-header{
+        @apply flex-row items-center justify-between mb-2.5 gap-5;
+    }
+    .profile-name{
+        @apply text-2xl font-sans-bold text-gray-600;
+    }
+    .profile-discription{
+        @apply text-base font-sans-bold text-gray-500  ;
+    }
+    .notification-bell{
+        @apply flex-row items-center justify-between gap-2;
+    }
+    .storage-saved-card{
+        @apply bg-[#5b8ac8] from-terracotta to-terracotta/80 rounded-3xl p-6 mb-6 text-white shadow-lg;
+    }
+    .storage-saved-card-header{
+        @apply flex-row items-center gap-3 mb-2;
+    }
+    .storage-saved-card-header-text{
+        @apply text-base font-sans-semibold text-white opacity-120;
+    }
+    .storage-saved-card-storage{
+        @apply text-4xl font-sans-extrabold text-white;
+    }
+    .storage-saved-card-description{
+        @apply font-sans-medium text-white opacity-120 text-xl;
+    }
+    .quick-actions-header{
+        @apply flex items-center justify-between mb-2.5;
+    }
+    .quick-actions-header-Text{
+        @apply text-xl font-sans-semibold text-black;
+    }
+    .quick-action-button{
+        @apply flex-row items-center justify-between gap-4;
+    }
+    .quick-action-button-action{
+        @apply flex-row items-center justify-center gap-2 bg-accent px-6 py-4 rounded-2xl w-full mb-6 shadow-md hover:bg-bg-accent/50 transition-colors
+    }
+    .quick-action-button-action-text{
+        @apply text-lg font-sans-semibold text-white;
+    }
+    .cleanup-categories-header-text{
+        @apply text-xl font-sans-semibold text-black;
+    }
+    .cleanup-categories{
+        @apply flex-row flex-wrap gap-4 p-4 justify-between;
+    }
+    .cleanup-category-card{
+        @apply bg-white rounded-2xl p-5 w-[45%] shadow-md;
+    }
+    .cleanup-category-card-icon{
+        @apply w-12 h-12 rounded-2xl items-center justify-center mb-3 overflow-hidden;
+    }
+    .cleanup-category-card-title{
+        @apply text-navy font-sans-bold mb-1;
+    }
+    .cleanup-card-subtitle{
+        @apply text-xs font-sans-light text-gray-500;
+    }
+    .cleanup-card-size{
+        @apply text-xs text-orange-500;
+    }
+}
