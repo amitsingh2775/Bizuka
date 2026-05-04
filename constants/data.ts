@@ -60,3 +60,12 @@ export const cleanupCards = [
     },
   ];
   
+export const getCircleProps = (radius: number, progress: number) => {
+  const circumference = 2 * Math.PI * radius;
+  const strokeDashoffset = circumference - (progress / 100) * circumference;
+
+  return {
+    circumference,
+    strokeDashoffset,
+  };
+};

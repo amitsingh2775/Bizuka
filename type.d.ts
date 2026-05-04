@@ -35,6 +35,10 @@ declare global {
         clearAll: () => void;
         requestPermission: () => Promise<void>;
     }
+    interface Stats{
+      duplicates:number,
+      space:string
+    }
 }
 
 export { };

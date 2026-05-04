@@ -9,6 +9,8 @@
     --color-foreground: #081126;
     --color-card: #fff8e7;
     --color-muted: #f6eecf;
+    --color-terracotta: #ea7a53;
+    --color-navy: #081126;
     --color-muted-foreground: rgba(0, 0, 0, 0.6);
     --color-primary: #081126;
     --color-accent: #ea7a53;
@@ -98,7 +100,7 @@
         @apply font-sans-medium text-white opacity-120 text-xl;
     }
     .quick-actions-header{
-        @apply flex items-center justify-between mb-2.5;
+        @apply flex  justify-between mb-2.5;
     }
     .quick-actions-header-Text{
         @apply text-xl font-sans-semibold text-black;
@@ -107,7 +109,7 @@
         @apply flex-row items-center justify-between gap-4;
     }
     .quick-action-button-action{
-        @apply flex-row items-center justify-center gap-2 bg-accent px-6 py-4 rounded-2xl w-full mb-6 shadow-md hover:bg-bg-accent/50 transition-colors
+        @apply flex-row items-center justify-center gap-2 bg-accent px-6 py-4 rounded-2xl w-full mb-6 shadow-md hover:bg-accent/50 transition-colors
     }
     .quick-action-button-action-text{
         @apply text-lg font-sans-semibold text-white;
@@ -132,5 +134,47 @@
     }
     .cleanup-card-size{
         @apply text-xs text-orange-500;
+    }
+    .scan-container {
+        @apply flex-1 items-center justify-center bg-background;
+    }
+    .scan-circle-wrapper {
+        @apply relative items-center justify-center w-64 h-64 mb-8;
+    }
+    .scan-circle-inner {
+        @apply absolute inset-0 flex-col items-center justify-center;
+    }
+    .scan-icon-style {
+        @apply mb-5 text-terracotta w-14 h-14;
+    }
+    .scan-progress-text {
+        @apply text-3xl font-sans-bold text-navy mt-2;
+    }
+    .scan-title {
+        @apply text-2xl font-sans-bold text-navy;
+    }
+    .scan-subtitle {
+        @apply text-lg text-muted-foreground mb-6;
+    }
+    .scan-stats-card {
+        @apply bg-white rounded-2xl p-4 w-full max-w-sm;
+    }
+    .scan-stats-row {
+        @apply flex flex-row justify-between text-sm mb-2;
+    }
+    .scan-stats-label {
+        @apply text-muted-foreground font-sans-bold;
+    }
+    .scan-stats-label-extrabold {
+        @apply text-muted-foreground font-sans-extrabold;
+    }
+    .scan-stats-value-yellow {
+        @apply text-yellow font-sans-bold;
+    }
+    .scan-stats-value-terracotta {
+        @apply text-terracotta font-sans-bold;
+    }
+    .scan-stats-value-green {
+        @apply text-halfgreen font-sans-bold;
     }
 }
